@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0035-search-insert-position) |
 | [0238-product-of-array-except-self](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0704-binary-search) |
+| [0896-monotonic-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0896-monotonic-array) |
 ## Binary Search
 |  |
 | ------- |
