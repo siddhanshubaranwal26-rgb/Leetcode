@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0189-rotate-array) |
+| [3536-maximum-product-of-two-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -47,4 +48,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0088-merge-sorted-array) |
+| [3536-maximum-product-of-two-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 <!---LeetCode Topics End-->
