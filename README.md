@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0704-binary-search) |
 | [0896-monotonic-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0896-monotonic-array) |
+| [3028-ant-on-the-boundary](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3028-ant-on-the-boundary) |
 ## Binary Search
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [3028-ant-on-the-boundary](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3028-ant-on-the-boundary) |
 ## Two Pointers
 |  |
 | ------- |
@@ -49,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0088-merge-sorted-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
+## Simulation
+|  |
+| ------- |
+| [3028-ant-on-the-boundary](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3028-ant-on-the-boundary) |
 <!---LeetCode Topics End-->
