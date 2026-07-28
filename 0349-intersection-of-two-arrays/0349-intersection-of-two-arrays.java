@@ -6,9 +6,9 @@ class Solution {
          for (int i : nums1) {
              list1.add(i);
          }
-            for(int j=0;j<nums2.length;j++){
-                if(list1.contains(nums2[j])){
-                    list.add(nums2[j]);
+            for(int i:nums2){
+                if(list1.contains(i)){
+                    list.add(i);
                 }
                 
             }
