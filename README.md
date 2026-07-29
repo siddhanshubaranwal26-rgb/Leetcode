@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0035-search-insert-position) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -71,4 +74,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
