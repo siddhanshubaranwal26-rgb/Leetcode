@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [3731-find-missing-elements](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3731-find-missing-elements) |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
