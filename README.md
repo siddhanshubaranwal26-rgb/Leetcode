@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0704-binary-search) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0704-binary-search) |
 ## Hash Table
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0392-is-subsequence) |
 ## Sorting
@@ -126,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 ## Enumeration
 |  |
 | ------- |
@@ -134,4 +138,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
