@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0877-stone-game) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0455-assign-cookies) |
 ## Sorting
 |  |
 | ------- |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -143,4 +146,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
