@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0392-is-subsequence](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0392-is-subsequence) |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1812-determine-color-of-a-chessboard-square) |
 ## Sliding Window
 |  |
 | ------- |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0877-stone-game) |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3875-construct-uniform-parity-array-i](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
