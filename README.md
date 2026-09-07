@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0877-stone-game) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0258-add-digits) |
 | [3028-ant-on-the-boundary](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3028-ant-on-the-boundary) |
 ## Heap (Priority Queue)
 |  |
@@ -168,4 +170,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0075-sort-colors) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
