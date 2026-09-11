@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [3028-ant-on-the-boundary](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3028-ant-on-the-boundary) |
+| [3483-unique-3-digit-even-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3731-find-missing-elements](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3731-find-missing-elements) |
 | [3875-construct-uniform-parity-array-i](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3903-smallest-stable-index-i) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [3483-unique-3-digit-even-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3731-find-missing-elements](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3731-find-missing-elements) |
 ## String
 |  |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
+| [3483-unique-3-digit-even-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -184,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0258-add-digits) |
+## Recursion
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
