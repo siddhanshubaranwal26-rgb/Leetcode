@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0896-monotonic-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [3028-ant-on-the-boundary](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3731-find-missing-elements](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3731-find-missing-elements) |
 | [3875-construct-uniform-parity-array-i](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
