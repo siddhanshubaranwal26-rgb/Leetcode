@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0836-rectangle-overlap](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0877-stone-game) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -198,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+## Geometry
+|  |
+| ------- |
+| [0836-rectangle-overlap](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0836-rectangle-overlap) |
 <!---LeetCode Topics End-->
