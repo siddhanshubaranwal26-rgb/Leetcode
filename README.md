@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0704-binary-search) |
+| [0867-transpose-matrix](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0896-monotonic-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0258-add-digits) |
+| [0867-transpose-matrix](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0867-transpose-matrix) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [3028-ant-on-the-boundary](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3028-ant-on-the-boundary) |
 ## Heap (Priority Queue)
@@ -203,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0836-rectangle-overlap) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
