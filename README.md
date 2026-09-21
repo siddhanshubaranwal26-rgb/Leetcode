@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0867-transpose-matrix) |
 | [0877-stone-game](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0877-stone-game) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 ## Math
 |  |
 | ------- |
