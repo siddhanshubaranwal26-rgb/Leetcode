@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2057-smallest-index-with-equal-value](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/2057-smallest-index-with-equal-value) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [3028-ant-on-the-boundary](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3483-unique-3-digit-even-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3731-find-missing-elements](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3731-find-missing-elements) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [3483-unique-3-digit-even-numbers](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3731-find-missing-elements](https://github.com/siddhanshubaranwal26-rgb/Leetcode/tree/master/3731-find-missing-elements) |
 ## String
